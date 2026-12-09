@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2026 셀프 연말정산 : 모각회 · 나의 기분 곡선</title>
+<title>2026 셀프 연말정산 : 모각회</title>
 <meta name="description" content="1~12월 달마다 기분과 기억에 남는 일을 적고, 1년의 기분 곡선을 그려 보는 워크시트예요.">
 <style>
 /* 본문: Pretendard 가변 글꼴 1.3.9 (SIL OFL 1.1 — OFL-Pretendard.txt) */
@@ -35,10 +35,7 @@ svg.i{width:16px;height:16px;flex-shrink:0;fill:none;stroke:currentColor;stroke-
 .site-nav{border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;height:60px;padding:0 40px}
 .wordmark{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:650}
 .wordmark svg{width:20px;height:20px;stroke-width:1.6}
-.pages{display:flex;gap:18px;font-size:12px}
-.pages a{color:var(--muted-foreground);text-decoration:none}
-.pages a:hover{color:var(--foreground)}
-.pages a[aria-current]{color:var(--foreground);font-weight:600}
+.nav-note{color:var(--muted-foreground);font-variant-numeric:tabular-nums;font-size:12px}
 
 .review-shell{max-width:1240px;margin:0 auto;padding:44px 40px 0}
 .page-header{margin-bottom:40px}
@@ -161,7 +158,6 @@ h1{font-family:var(--font-display);font-size:34px;font-weight:500;line-height:1.
 }
 @media (max-width:600px){
   .site-nav{height:52px;padding:0 20px}
-  .pages{gap:12px;font-size:11px}
   .review-shell{padding:28px 20px 0}
   .page-header{margin-bottom:28px}
   h1{font-size:26px}
@@ -215,7 +211,7 @@ h1{font-family:var(--font-display);font-size:34px;font-weight:500;line-height:1.
 
 <nav class="site-nav" aria-label="모각회">
   <div class="wordmark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12"/><path d="M17.196 9 6.804 15"/><path d="m6.804 9 10.392 6"/></svg>모각회</div>
-  <div class="pages"><a href="./" aria-current="page">기분 곡선</a><a href="templates.html">회고 템플릿</a><a href="cards.html">질문 카드</a></div>
+  <span class="nav-note">2026</span>
 </nav>
 
 <main class="review-shell">
