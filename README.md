@@ -14,6 +14,5 @@
 - `index.html` : 기분 곡선 워크시트
 - 글꼴: 본문은 Pretendard 가변 글꼴(`PretendardVariable.woff2`, SIL OFL 1.1, 라이선스 `OFL-Pretendard.txt`), 제목은 Noto Serif KR 일부 글자판(`serif-display-500.woff2`, SIL OFL 1.1, 라이선스 `OFL-NotoSerifKR.txt`)
 - `html2canvas.min.js` : 이미지 저장 도구 (html2canvas 1.4.1, MIT). 라이선스는 `LICENSE-html2canvas.txt`
-- `nm-*.woff2`, `OFL-NanumMyeongjo.txt`, `fonts.css`, `sck-sans-*.woff2`, `OFL-IBM-Plex-Sans-KR.txt` : 예전 디자인에서 쓰던 글꼴. 지금은 쓰지 않아요
 
 외부 서버에서 아무것도 불러오지 않아요.
