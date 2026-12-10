@@ -130,6 +130,8 @@ h1{font-family:var(--font-display);font-size:34px;font-weight:500;line-height:1.
 .page-footer{border-top:1px solid var(--border);color:var(--muted-foreground);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding:22px 0 28px;font-size:12px}
 .page-footer .saved{display:flex;align-items:center;gap:6px}
 .page-footer .saved svg{width:12px;height:12px}
+.page-footer .maker{color:inherit;text-decoration:none;text-underline-offset:3px}
+.page-footer .maker:hover,.page-footer .maker:focus-visible{text-decoration:underline;outline:none}
 
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--foreground);color:var(--primary-foreground);padding:9px 16px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:11}
 .toast.on{opacity:1}
@@ -230,7 +232,7 @@ h1{font-family:var(--font-display);font-size:34px;font-weight:500;line-height:1.
   <section class="summary-view" id="summary" hidden></section>
 
   <footer class="page-footer">
-    <span>모각회 · 나를 돌아보는 작은 모임</span>
+    <span>모각회 · 나를 돌아보는 작은 모임 · 만든 사람 <a class="maker" href="https://github.com/JJeongLee" target="_blank" rel="noopener">@JJeongLee</a></span>
     <span class="saved" id="saved"><svg class="i"><use href="#i-check"/></svg>이 노트북 브라우저에 기록이 저장됩니다</span>
   </footer>
 </main>
