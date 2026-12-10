@@ -11,8 +11,13 @@
 
 ## 파일
 
-- `index.html` : 기분 곡선 워크시트
-- 글꼴: 본문은 Pretendard 가변 글꼴(`PretendardVariable.woff2`, SIL OFL 1.1, 라이선스 `OFL-Pretendard.txt`), 제목은 Noto Serif KR 일부 글자판(`serif-display-500.woff2`, SIL OFL 1.1, 라이선스 `OFL-NotoSerifKR.txt`)
-- `html2canvas.min.js` : 이미지 저장 도구 (html2canvas 1.4.1, MIT). 라이선스는 `LICENSE-html2canvas.txt`
+| 파일 | 무엇인가요 |
+|---|---|
+| `index.html` | 기분 곡선 페이지예요. 화면, 자동 저장, 요약, 이미지 저장 기능이 모두 이 파일 하나에 들어 있어요. |
+| `PretendardVariable.woff2` | 본문 글꼴 Pretendard예요. |
+| `serif-display-500.woff2` | 제목 글꼴 Noto Serif KR이에요. 제목에 쓰는 글자만 골라 담아서 파일이 작아요. |
+| `html2canvas.min.js` | 요약 화면을 PNG 이미지로 저장할 때 쓰는 도구예요. |
+| `OFL-Pretendard.txt`<br>`OFL-NotoSerifKR.txt`<br>`LICENSE-html2canvas.txt` | 위 글꼴 두 개(SIL OFL 1.1)와 이미지 저장 도구(html2canvas 1.4.1, MIT)의 라이선스예요. 무료로 쓰는 대신 함께 두어야 해요. |
+| `README.md` | 지금 보고 있는 안내 문서예요. |
 
-외부 서버에서 아무것도 불러오지 않아요.
+필요한 파일이 모두 이 저장소 안에 있어서 다른 서버에서 아무것도 불러오지 않아요. 쓴 내용도 서버로 보내지 않아요.
